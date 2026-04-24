@@ -37,7 +37,6 @@ student-manager/
 
 ## Anh chup ket qua
 
-Dat anh vao thu muc `screenshots/` va cap nhat duong dan ben duoi:
 
 ```md
 ![Backend CPT](screenshots/backend-cpt.png)
@@ -45,9 +44,4 @@ Dat anh vao thu muc `screenshots/` va cap nhat duong dan ben duoi:
 ![Shortcode Table](screenshots/shortcode-table.png)
 ```
 
-## File nop
-
-- `student-manager.zip` (file nen plugin)
-- Link git code hoan chinh
-- README co anh chup ket qua
 
